@@ -17,3 +17,5 @@ I would try to work in concert with your friend, and then build in the professio
 
 And in turn building an internal HR platform using MVC for the current requirements within those stakeholders.
 
+The Application Process being external would be a feature for React App... Each Feature being a container to keep everything lightweight and highly maintainable.
+
