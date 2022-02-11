@@ -11,7 +11,7 @@ An Application is Received and is Hired Becomes Employee Else Is Applicant Statu
 
 That is the overall idea.
 
-Hiring these guys will save your company a lot of money in tried attempts it will also provide a string foundation to encompass a fully integrated application environment to properly manage the schools platform.
+Hiring these guys will save your company a lot of money in tried attempts it will also provide a realistic foundation to encompass a fully integrated application environment to properly manage the schools platform and have the proper layout that will be appreciated by developers you intend to hire in the future.
 
 I would try to work in concert with your friend, and then build in the professional consultations to create the foundation being the future of ...
 
